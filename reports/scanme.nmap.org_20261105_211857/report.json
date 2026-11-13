@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "target_raw": "scanme.nmap.org",
+    "base": "https://scanme.nmap.org",
+    "host": "scanme.nmap.org",
+    "domain": "scanme.nmap.org",
+    "started": "2026-11-05 14:18:57 UTC",
+    "stages": [
+      "http",
+      "dns",
+      "ports",
+      "report"
+    ],
+    "threads": 10,
+    "fast": true,
+    "deep": false,
+    "mode": "fast",
+    "started_ts": 1793888337.3539279,
+    "duration_s": 5.6,
+    "finished": "2026-11-05 14:19:02 UTC"
+  },
+  "summary": {
+    "stages_run": [
+      "http",
+      "dns",
+      "ports",
+      "report"
+    ],
+    "mode": "fast",
+    "tech": [],
+    "waf": [],
+    "subdomains": 0,
+    "live_subdomains": 0,
+    "related_hosts": 0,
+    "other_sites": [],
+    "endpoints": 0,
+    "path_hits": 0,
+    "secrets": 0,
+    "emails": 0,
+    "open_ports": [
+      80
+    ],
+    "findings_by_sev": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 1
+    },
+    "evidence_status": {
+      "CONFIRMED": 0,
+      "OBSERVED": 1,
+      "SPECULATIVE": 0
+    },
+    "zero_fp_gate": "CONFIRMED requires raw HTTP proof; SPECULATIVE must be verified live before reporting",
+    "artifact_dirs": {
+      "findings": 0,
+      "pocs": 0,
+      "evidence": "evidence/"
+    },
+    "next_actions": []
+  },
+  "results": {
+    "http": {
+      "headers": {},
+      "security": {},
+      "tech": [],
+      "waf": [],
+      "extras": {},
+      "status": null
+    },
+    "dns": {
+      "A": [
+        "45.33.32.156"
+      ],
+      "AAAA": [
+        "2600:3c01::f03c:91ff:fe18:bb2f"
+      ],
+      "RESOLVED": [
+        "2600:3c01::f03c:91ff:fe18:bb2f",
+        "45.33.32.156"
+      ]
+    },
+    "ports": {
+      "host": "scanme.nmap.org",
+      "open": [
+        80
+      ],
+      "scanned": 20
+    }
+  },
+  "findings": [
+    {
+      "severity": "info",
+      "title": "Open port 80/tcp on scanme.nmap.org",
+      "stage": "ports",
+      "id": 1,
+      "evidence_status": "OBSERVED"
+    }
+  ],
+  "endpoints": [],
+  "hosts": [],
+  "emails": [],
+  "social": [],
+  "other_sites": [],
+  "external_urls": []
+}

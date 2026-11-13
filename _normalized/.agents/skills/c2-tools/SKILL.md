@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.agents\skills\c2-tools\SKILL.md

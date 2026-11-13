@@ -1,0 +1,71 @@
+{
+  "probed": 40,
+  "hits": [
+    {
+      "path": "/.env",
+      "status": 403,
+      "len": 276,
+      "type": "text/html; charset=iso-8859-1",
+      "location": "",
+      "evidence": {
+        "url": "https://ywh.comptage.zecible.fr/.env",
+        "request": "GET /.env HTTP/1.1\nHost: ywh.comptage.zecible.fr\nUser-Agent: Mozilla/5.0 (compatible; YATIM-Security-Auditor/1.0; YesWeHa\nAccept: */*",
+        "response": "HTTP/1.1 403 Forbidden\nDate: Sat, 07 Nov 2026 08:56:31 GMT\nServer: YwhModSec\nStrict-Transport-Security: max-age=31536000; includeSubDomains; preload\nX-Frame-Options: sameorigin\nX-Content-Type-Options: nosniff\nReferrer-Policy: strict-origin-when-cross-origin\nX-XSS-Protection: 1; mode=block\nExpect-CT: max-age=0\nCache-Control: no-cache\nExpires: 0\nFeature-Policy: accelerometer 'none'; autoplay 'none'; camera 'none'; encrypted-media 'none'; fullscreen 'self'; geolocation 'none'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'none'; sync-xhr 'none'; usb 'none';\nContent-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.zecible.fr *.zcb.fr *.google-analytics.com *.googleapis.com *.gstatic.com *.google.com *.googletagmanager.com *.matomo.cloud *.doubleclick.net *.google.com *.google.fr;\nContent-Length: 276\nKeep-Alive: timeout=3\nConnection: Keep-Alive\nContent-Type: text/html; charset=iso-8859-1\n\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<hr>\n<address>YwhModSec Server at ywh.comptage.zecible.fr Port 443</address>\n</body></html>\n"
+      },
+      "url": "https://ywh.comptage.zecible.fr/.env"
+    },
+    {
+      "path": "/.git/HEAD",
+      "status": 403,
+      "len": 276,
+      "type": "text/html; charset=iso-8859-1",
+      "location": "",
+      "evidence": {
+        "url": "https://ywh.comptage.zecible.fr/.git/HEAD",
+        "request": "GET /.git/HEAD HTTP/1.1\nHost: ywh.comptage.zecible.fr\nUser-Agent: Mozilla/5.0 (compatible; YATIM-Security-Auditor/1.0; YesWeHa\nAccept: */*",
+        "response": "HTTP/1.1 403 Forbidden\nDate: Sat, 07 Nov 2026 08:56:30 GMT\nServer: YwhModSec\nStrict-Transport-Security: max-age=31536000; includeSubDomains; preload\nX-Frame-Options: sameorigin\nX-Content-Type-Options: nosniff\nReferrer-Policy: strict-origin-when-cross-origin\nX-XSS-Protection: 1; mode=block\nExpect-CT: max-age=0\nCache-Control: no-cache\nExpires: 0\nFeature-Policy: accelerometer 'none'; autoplay 'none'; camera 'none'; encrypted-media 'none'; fullscreen 'self'; geolocation 'none'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'none'; sync-xhr 'none'; usb 'none';\nContent-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.zecible.fr *.zcb.fr *.google-analytics.com *.googleapis.com *.gstatic.com *.google.com *.googletagmanager.com *.matomo.cloud *.doubleclick.net *.google.com *.google.fr;\nContent-Length: 276\nKeep-Alive: timeout=3\nConnection: Keep-Alive\nContent-Type: text/html; charset=iso-8859-1\n\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<hr>\n<address>YwhModSec Server at ywh.comptage.zecible.fr Port 443</address>\n</body></html>\n"
+      },
+      "url": "https://ywh.comptage.zecible.fr/.git/HEAD"
+    },
+    {
+      "path": "/.git/config",
+      "status": 403,
+      "len": 276,
+      "type": "text/html; charset=iso-8859-1",
+      "location": "",
+      "evidence": {
+        "url": "https://ywh.comptage.zecible.fr/.git/config",
+        "request": "GET /.git/config HTTP/1.1\nHost: ywh.comptage.zecible.fr\nUser-Agent: Mozilla/5.0 (compatible; YATIM-Security-Auditor/1.0; YesWeHa\nAccept: */*",
+        "response": "HTTP/1.1 403 Forbidden\nDate: Sat, 07 Nov 2026 08:56:31 GMT\nServer: YwhModSec\nStrict-Transport-Security: max-age=31536000; includeSubDomains; preload\nX-Frame-Options: sameorigin\nX-Content-Type-Options: nosniff\nReferrer-Policy: strict-origin-when-cross-origin\nX-XSS-Protection: 1; mode=block\nExpect-CT: max-age=0\nCache-Control: no-cache\nExpires: 0\nFeature-Policy: accelerometer 'none'; autoplay 'none'; camera 'none'; encrypted-media 'none'; fullscreen 'self'; geolocation 'none'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'none'; sync-xhr 'none'; usb 'none';\nContent-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.zecible.fr *.zcb.fr *.google-analytics.com *.googleapis.com *.gstatic.com *.google.com *.googletagmanager.com *.matomo.cloud *.doubleclick.net *.google.com *.google.fr;\nContent-Length: 276\nKeep-Alive: timeout=3\nConnection: Keep-Alive\nContent-Type: text/html; charset=iso-8859-1\n\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<hr>\n<address>YwhModSec Server at ywh.comptage.zecible.fr Port 443</address>\n</body></html>\n"
+      },
+      "url": "https://ywh.comptage.zecible.fr/.git/config"
+    },
+    {
+      "path": "/.gitignore",
+      "status": 403,
+      "len": 276,
+      "type": "text/html; charset=iso-8859-1",
+      "location": "",
+      "evidence": {
+        "url": "https://ywh.comptage.zecible.fr/.gitignore",
+        "request": "GET /.gitignore HTTP/1.1\nHost: ywh.comptage.zecible.fr\nUser-Agent: Mozilla/5.0 (compatible; YATIM-Security-Auditor/1.0; YesWeHa\nAccept: */*",
+        "response": "HTTP/1.1 403 Forbidden\nDate: Sat, 07 Nov 2026 08:56:31 GMT\nServer: YwhModSec\nStrict-Transport-Security: max-age=31536000; includeSubDomains; preload\nX-Frame-Options: sameorigin\nX-Content-Type-Options: nosniff\nReferrer-Policy: strict-origin-when-cross-origin\nX-XSS-Protection: 1; mode=block\nExpect-CT: max-age=0\nCache-Control: no-cache\nExpires: 0\nFeature-Policy: accelerometer 'none'; autoplay 'none'; camera 'none'; encrypted-media 'none'; fullscreen 'self'; geolocation 'none'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'none'; sync-xhr 'none'; usb 'none';\nContent-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.zecible.fr *.zcb.fr *.google-analytics.com *.googleapis.com *.gstatic.com *.google.com *.googletagmanager.com *.matomo.cloud *.doubleclick.net *.google.com *.google.fr;\nContent-Length: 276\nKeep-Alive: timeout=3\nConnection: Keep-Alive\nContent-Type: text/html; charset=iso-8859-1\n\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<hr>\n<address>YwhModSec Server at ywh.comptage.zecible.fr Port 443</address>\n</body></html>\n"
+      },
+      "url": "https://ywh.comptage.zecible.fr/.gitignore"
+    },
+    {
+      "path": "/.svn/entries",
+      "status": 403,
+      "len": 276,
+      "type": "text/html; charset=iso-8859-1",
+      "location": "",
+      "evidence": {
+        "url": "https://ywh.comptage.zecible.fr/.svn/entries",
+        "request": "GET /.svn/entries HTTP/1.1\nHost: ywh.comptage.zecible.fr\nUser-Agent: Mozilla/5.0 (compatible; YATIM-Security-Auditor/1.0; YesWeHa\nAccept: */*",
+        "response": "HTTP/1.1 403 Forbidden\nDate: Sat, 07 Nov 2026 08:56:31 GMT\nServer: YwhModSec\nStrict-Transport-Security: max-age=31536000; includeSubDomains; preload\nX-Frame-Options: sameorigin\nX-Content-Type-Options: nosniff\nReferrer-Policy: strict-origin-when-cross-origin\nX-XSS-Protection: 1; mode=block\nExpect-CT: max-age=0\nCache-Control: no-cache\nExpires: 0\nFeature-Policy: accelerometer 'none'; autoplay 'none'; camera 'none'; encrypted-media 'none'; fullscreen 'self'; geolocation 'none'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'none'; sync-xhr 'none'; usb 'none';\nContent-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.zecible.fr *.zcb.fr *.google-analytics.com *.googleapis.com *.gstatic.com *.google.com *.googletagmanager.com *.matomo.cloud *.doubleclick.net *.google.com *.google.fr;\nContent-Length: 276\nKeep-Alive: timeout=3\nConnection: Keep-Alive\nContent-Type: text/html; charset=iso-8859-1\n\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<hr>\n<address>YwhModSec Server at ywh.comptage.zecible.fr Port 443</address>\n</body></html>\n"
+      },
+      "url": "https://ywh.comptage.zecible.fr/.svn/entries"
+    }
+  ],
+  "deduped": 0
+}

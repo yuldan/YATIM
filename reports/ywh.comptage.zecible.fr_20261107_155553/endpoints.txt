@@ -1,0 +1,4 @@
+/b2b
+/b2b_decideurs
+/b2c
+/identification.php

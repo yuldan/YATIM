@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.agents\skills\windows-disk-cleanup\scripts\disk_clean_big.ps1

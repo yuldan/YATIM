@@ -1,0 +1,18 @@
+{
+  "target": "ywh.comptage.zecible.fr_20261107_155553",
+  "scan_time": "2026-11-07 15:55:58",
+  "total_findings": 0,
+  "severity_summary": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0,
+    "INFORMATIONAL": 0
+  },
+  "findings": [],
+  "pocs": [],
+  "evidence_files": [
+    "http_output.json",
+    "recon_notes.md"
+  ]
+}

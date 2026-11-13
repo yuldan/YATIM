@@ -1,0 +1,17 @@
+{
+  "scripts": [
+    "https://ywh.static.zecible.fr/theme/v8.1.6/assets/plugins/global/plugins.bundle.js",
+    "https://ywh.static.zecible.fr/theme/v8.1.6/assets/js/theme2.scripts.bundle.js",
+    "https://ywh.static.zecible.fr/js/common.js",
+    "https://ywh.fichiers.zecible.fr/fichiers.js?t=1782471718",
+    "https://ywh.static.zecible.fr/js/tarteaucitron/tarteaucitron.js"
+  ],
+  "endpoints": [
+    "/search.php"
+  ],
+  "secrets": [],
+  "apis": [
+    "/search.php"
+  ],
+  "libs": []
+}

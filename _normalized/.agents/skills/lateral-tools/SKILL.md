@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.agents\skills\lateral-tools\SKILL.md

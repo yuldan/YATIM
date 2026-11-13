@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/memory\DEPLOY_MODE.md

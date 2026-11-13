@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.agents\skills\ghost-opsec-mode\SKILL.md

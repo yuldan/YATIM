@@ -1,0 +1,3 @@
+/
+/fichiers.js
+/search.php

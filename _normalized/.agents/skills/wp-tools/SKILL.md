@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.agents\skills\wp-tools\SKILL.md

@@ -1,0 +1,10 @@
+{
+  "schemas": [],
+  "graphql": {
+    "error": "HTTPSConnectionPool(host='ywh.fichiers.zecible.fr', port=443): Read timed out. (read timeout=8)"
+  },
+  "paths_harvested": 0,
+  "notes": [
+    "no API schema surface detected"
+  ]
+}

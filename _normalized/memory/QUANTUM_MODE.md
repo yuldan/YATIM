@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/memory\QUANTUM_MODE.md

@@ -1,0 +1,6 @@
+/
+/contact
+/destinataires
+/faq
+/mydata.js
+/rgpd

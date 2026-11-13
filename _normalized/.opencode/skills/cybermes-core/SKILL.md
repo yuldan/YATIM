@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.opencode\skills\cybermes-core\SKILL.md

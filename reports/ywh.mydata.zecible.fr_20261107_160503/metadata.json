@@ -1,0 +1,25 @@
+{
+  "target": "ywh.mydata.zecible.fr_20261107_160503",
+  "scan_time": "2026-11-07 16:10:06",
+  "total_findings": 0,
+  "severity_summary": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0,
+    "INFORMATIONAL": 0
+  },
+  "findings": [],
+  "pocs": [],
+  "evidence_files": [
+    "api_output.json",
+    "dns_output.json",
+    "http_output.json",
+    "js_output.json",
+    "methods_output.json",
+    "quick_output.json",
+    "recon_notes.md",
+    "robots_output.json",
+    "wayback_output.json"
+  ]
+}

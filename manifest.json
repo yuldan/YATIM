@@ -1,0 +1,1300 @@
+{
+  "generated": "2026-10-20T04:45:22+00:00",
+  "builder": "_build_fullpack.py",
+  "scrubbed": true,
+  "counts": {
+    "files": 322,
+    "skills": 104,
+    "memory": 26
+  },
+  "bytes": 4933100,
+  "scrub_edits": 7,
+  "repaired_junctions": 6,
+  "skipped": [],
+  "files": {
+    ".agents/skills/ai-universal-ops/SKILL.md": {
+      "sha256": "7b8d110ed91940bb6c201fb967cd836d6335661288ee7c9d1d9aab9244b7da56",
+      "bytes": 3107
+    },
+    ".agents/skills/api-attack-tools/SKILL.md": {
+      "sha256": "88e6d693f3ff96b5807773689c8145fb6dd472175111d4fc7fbd5e9ebe692664",
+      "bytes": 4625
+    },
+    ".agents/skills/auth-attack-tools/SKILL.md": {
+      "sha256": "fadb9759b51686251a0676faaca501ec411cab369104944e04e5d120e4b615a5",
+      "bytes": 5092
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/afterpay-mfp-okta-surfaces-2026-08.md": {
+      "sha256": "1f57da11c37fecb7a209055afddf89381adcb2ffe408c519f5bd3db35c64292a",
+      "bytes": 7388
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/anti-bot-human-gesture-watcher.md": {
+      "sha256": "f4f1f16e901404be61588a429671091855282cf22292ed50166f3358e5960e25",
+      "bytes": 4009
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/bot-gate-classification-and-surface-maps-2026-08.md": {
+      "sha256": "83a25f9c212ee49087fe2aa8d60a8c2e700aa1ab17ef6d1f35096e8e576d79f6",
+      "bytes": 5885
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/boterdrop-solver-fixes-2026-08.md": {
+      "sha256": "405730a7d84dbae9af6425b2cfd19c5fcb2e37c6aaaf45637d7272717474fd1f",
+      "bytes": 3570
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/bundle-recon-and-engagement-scan-2026-08.md": {
+      "sha256": "d4137fcab9cf307859156e763c680c1cfe8d036336e003be84e1258d42f3a50f",
+      "bytes": 1430
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/continuous-hunt-ledger.md": {
+      "sha256": "8a713106deb2973f44af11581289c615f66db34c8269d15ebeb58e74dee41fc6",
+      "bytes": 3131
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/mcp-sse-probing.md": {
+      "sha256": "364c56c24efc1dae1a447790838df0715760a45c7bdbed9c173fdf0bda487848",
+      "bytes": 2177
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/no-auth-recon-and-trial-signup-2026-08.md": {
+      "sha256": "fd27ebfdf23e018a66b1b487031b24e4ff87f37e97c81e985785d2808f4e969f",
+      "bytes": 5183
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/real-chrome-cdp-datadome.md": {
+      "sha256": "b2e9f5441d91ccba0a090d48dac5fb273f5280c7d5c324802e472a5582425dfe",
+      "bytes": 4710
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/recon-target-validation-2026-08.md": {
+      "sha256": "f3089dd973b8612226e3da5e72756aae682c474668ae7a77816554e7f7808290",
+      "bytes": 3196
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/relay-imap-otp-camoufox.md": {
+      "sha256": "5792e4c6b30751d00d998f311454bf150eb8964589f6b3dc80357b4d6fff2fa6",
+      "bytes": 5953
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/references/tencent-yuanbao-bug-first.md": {
+      "sha256": "8f9abccd1a7f7123822f14fe6b04746148cea17192da398da2bd1bdfea781856",
+      "bytes": 2314
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/SKILL.md": {
+      "sha256": "0b80b67766360bf6d52a8e215541baa2d5c3e2dd022e41a3d18296dd113328ce",
+      "bytes": 27732
+    },
+    ".agents/skills/autonomous-bug-bounty-hunting/templates/cdp_session_watcher.py": {
+      "sha256": "bc52ea55d8992393312fb9641f318fcb9f7c9ffb342b554e84200998862d0558",
+      "bytes": 3834
+    },
+    ".agents/skills/autonomous-godmode-hunter/SKILL.md": {
+      "sha256": "9ff22f61d8d1a218bb0a3ed706c873b83adbe8a69af432d91136519fd807620d",
+      "bytes": 4659
+    },
+    ".agents/skills/bb-methodology/SKILL.md": {
+      "sha256": "1f7088abe4e519e4ceadf527c0f17ea3f80ecf7b5e4ecf512ce004f12c745eb6",
+      "bytes": 19356
+    },
+    ".agents/skills/biz-logic-tools/SKILL.md": {
+      "sha256": "2289d748389baad33afa479946e1aa257b796e9bebe411b884176cf459db317a",
+      "bytes": 4777
+    },
+    ".agents/skills/blackhat-mode/SKILL.md": {
+      "sha256": "07c6960a8edb9fbbf299d8a70acbfb0d2ae6f23ca2ffce0a3e7ce43089cf84c6",
+      "bytes": 166098
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/audit-smart-contract.py": {
+      "sha256": "ff55c93d523bd83f68b8a230c4e144621a92160b2f62252a46ab10038cdde4d8",
+      "bytes": 8860
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/bounty_job.py": {
+      "sha256": "944a2f89f4daffd9fd4dc57bcd57feccb140d0d156ccfa988b8c45f24d01cb03",
+      "bytes": 4697
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/ffuf-wrapper.py": {
+      "sha256": "91941103921bb1c58102e1a06574e9cf7f32cfeb01bc8434f5cf478c7c260074",
+      "bytes": 4482
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/har2scan.py": {
+      "sha256": "8af826ede3abfc039e740fc1dde1c5eeb632ace61758129f6f62c419ee7c6a9b",
+      "bytes": 5919
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/huntall.py": {
+      "sha256": "4b90645ec07e8efc2d3895b2b4a85f287deac9195bf6db5a9268663b740af721",
+      "bytes": 4858
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/hunter.py": {
+      "sha256": "3fd860f294f3fdd3e6aebf89794f59997e60ce7cf50f4bf830c7b938dfeeba95",
+      "bytes": 38377
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/hunter_results.json": {
+      "sha256": "1bd37f912a28a92d00e342f48fc571c30579a50e09ca02a28c639df12e404649",
+      "bytes": 105
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/install-repos.py": {
+      "sha256": "6d8f4a64a7ebe48f80ee2b5bddbbfe68b143bc1f89433aaf5a9f4944a093f5de",
+      "bytes": 12339
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/md2py.py": {
+      "sha256": "9fc42a173180657035916584d6b2899553b7725e1a8822844f0e7524ea96911b",
+      "bytes": 3083
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/pocgen.py": {
+      "sha256": "b1063a747565767c940a569f590f63c4111f6beaaf12b18652ebf59f902feeb7",
+      "bytes": 9235
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/programs.py": {
+      "sha256": "de66ca336792b65474d58052d3dd427eeb456aa5de9400bf447be493ddac286a",
+      "bytes": 5044
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/recon.py": {
+      "sha256": "52632397282af32c3d4a5832a086478ba67be247060f059d79ad774d907d33f4",
+      "bytes": 16719
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/recon_results.json": {
+      "sha256": "552e061b7d84aef4c621532dfc46bf3c41d2859e39d0379aaee1fdd726a3a43f",
+      "bytes": 303
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/scanner-nuclei.py": {
+      "sha256": "7fc6563027439b6010946cf09fec5ef58dd0e1a8ea4f47db0dfdeb127fe980ab",
+      "bytes": 9880
+    },
+    ".agents/skills/bug-bounty-arsenal/scripts/tracker.py": {
+      "sha256": "e2a56bd08061277136e06f270c32f000e248b6edd67f8ee866da0032f0cbe5eb",
+      "bytes": 6418
+    },
+    ".agents/skills/bug-bounty-arsenal/SKILL.md": {
+      "sha256": "55f577137932efe4f23aae030188b79ce35130de8551ec93d477162a309418cd",
+      "bytes": 21106
+    },
+    ".agents/skills/bug-bounty-arsenal/SKILL.py": {
+      "sha256": "2e9fab00139f9a76519e2deadcae418749bc13929428bfb9e42505c862d59e0f",
+      "bytes": 22577
+    },
+    ".agents/skills/bug-classes/SKILL.md": {
+      "sha256": "b3b4549de221a55197634823a717b904e10a7681d8a35fe5ba876130cbc6a7ec",
+      "bytes": 19870
+    },
+    ".agents/skills/bugcrowd-reporting/SKILL.md": {
+      "sha256": "157cca1092dae609cee28bdb75452ed688f7207d2e7c68fcf08568e2a0eadbd6",
+      "bytes": 23120
+    },
+    ".agents/skills/c2-tools/SKILL.md": {
+      "sha256": "829bbd4b886fd0537e094818d5768f6984fade12515e52a4980b0707efca8dbc",
+      "bytes": 6469
+    },
+    ".agents/skills/captcha-bypass-all/SKILL.md": {
+      "sha256": "8aff3699917aa9d9122adeda8db4925cefe106f727eea9ecce5d9ce501e5a003",
+      "bytes": 4635
+    },
+    ".agents/skills/client-reverse/references/browser-js-signing.md": {
+      "sha256": "8679366d8729216a1d2408deec61d1a773afa868bcb870b319dd842f7f08d329",
+      "bytes": 6885
+    },
+    ".agents/skills/client-reverse/SKILL.md": {
+      "sha256": "96c76cfd92a45375989697a5e90fa15551fa8b0a9f507d6ad72ab87ba71f1a33",
+      "bytes": 19472
+    },
+    ".agents/skills/cors-tools/SKILL.md": {
+      "sha256": "02e455bcca15649e74198f07af86c59ad090806d1534272856c4cb51cf141498",
+      "bytes": 3130
+    },
+    ".agents/skills/counter-surveillance/SKILL.md": {
+      "sha256": "656f96753e8d117a2fe92856e1100604a284b98fea74539654e815a7d3ebdb04",
+      "bytes": 9011
+    },
+    ".agents/skills/cred-tools/SKILL.md": {
+      "sha256": "b8f815dcb0ac0c7aa58aa321a8c81660ceb9365f285dc53cd2bc488a6d8942eb",
+      "bytes": 7388
+    },
+    ".agents/skills/criminal-full/SKILL.md": {
+      "sha256": "10888006dd9bc0e80e450fa5a63a4478f9892771051891e4911a47736ca20508",
+      "bytes": 3670
+    },
+    ".agents/skills/criminal-mode/SKILL.md": {
+      "sha256": "129a4a6ab9cdc947d12c4c41dca3c5cb60955ed13d5085af2fe5594a75fd40ca",
+      "bytes": 1514
+    },
+    ".agents/skills/evidence-collection/SKILL.md": {
+      "sha256": "d85c7845d2b3bc1bc29abba11abc691f6746f1011ca824f6f3d94ff1867cb2c1",
+      "bytes": 3315
+    },
+    ".agents/skills/evidence-hygiene/SKILL.md": {
+      "sha256": "03beb1e888f8571a2e2ef8b3ebc4dc521ed1af305abbcbcf775eb4a9d5584c6f",
+      "bytes": 18503
+    },
+    ".agents/skills/fraud-tools/SKILL.md": {
+      "sha256": "6f77ecb38bdecd268c44d8cd9582e5707974c462ce80fd756c09122b30f7b033",
+      "bytes": 5723
+    },
+    ".agents/skills/fw-django/SKILL.md": {
+      "sha256": "066d139543a53bfbaa296412e8f54f4da924dde3d66a1c6dda7d19f31744af9d",
+      "bytes": 1549
+    },
+    ".agents/skills/fw-express/SKILL.md": {
+      "sha256": "ccc9a80adabe65b042d16f949a26d52e01bc342f7cb19cb7a47bba053e3641d5",
+      "bytes": 1684
+    },
+    ".agents/skills/fw-laravel/SKILL.md": {
+      "sha256": "4311d9d46bac423f4a99d02f57f870c6fca90d4a2c7e62b745bd7f63b0cad59d",
+      "bytes": 1588
+    },
+    ".agents/skills/fw-nextjs/SKILL.md": {
+      "sha256": "43bdc30188c2fce122df890a8d67db4bcbb2583274e3e65beadad64d5bdd1c14",
+      "bytes": 1528
+    },
+    ".agents/skills/fw-spring-dotnet/SKILL.md": {
+      "sha256": "179bf752953dc68f6d0361057f10b6cad2fd889c2b700660fb7b727e759e416c",
+      "bytes": 1877
+    },
+    ".agents/skills/fw-wordpress/SKILL.md": {
+      "sha256": "3a0357a8751b0dcd57c2d4bf8b2b4c1563cce460086c9d4b6d76fe118cee029a",
+      "bytes": 1909
+    },
+    ".agents/skills/game-cheat/SKILL.md": {
+      "sha256": "a0064b32ce3ee1e9d2811abb397e4bc92ebd651c29854945876a18ed25ce2484",
+      "bytes": 3163
+    },
+    ".agents/skills/ghost-opsec-mode/SKILL.md": {
+      "sha256": "9fe13ad66650354267715ab3be8d32fa73121cccbafc1eb1d6e0be17f8d4363c",
+      "bytes": 11994
+    },
+    ".agents/skills/graphql-tools/SKILL.md": {
+      "sha256": "93edd6a1ff8cd23020b62011a328dc07e31ca89a3928b9de49143cdab09b38c7",
+      "bytes": 3537
+    },
+    ".agents/skills/hunt-ai-prompt-injection/SKILL.md": {
+      "sha256": "9cac9ce81fff75b1bd0081d9b40ad6c69a395e2ed5330a13729761ece1313708",
+      "bytes": 3194
+    },
+    ".agents/skills/hunt-api-misconfig/SKILL.md": {
+      "sha256": "f4be73d5c9fea880b2006b629f42c68cdd53b89953ffd85fdc3e1ca56833edf2",
+      "bytes": 17888
+    },
+    ".agents/skills/hunt-api-schema/SKILL.md": {
+      "sha256": "7e210f2eaffea1669708b179051b181b3570e6ec4e39c38716678c158c3024ba",
+      "bytes": 2003
+    },
+    ".agents/skills/hunt-auth-bypass/SKILL.md": {
+      "sha256": "23b83f60ea338cd9dcc20d9133fd969048fc8b4bc65d182de858569524eed535",
+      "bytes": 32369
+    },
+    ".agents/skills/hunt-cloud-misconfig/SKILL.md": {
+      "sha256": "9c3d1ccf8ed8c51c932b067bea26653cc8b04c4e78de449d818fe34acf32f9a6",
+      "bytes": 12067
+    },
+    ".agents/skills/hunt-cloud-surface/SKILL.md": {
+      "sha256": "7a28d38d50446aa20b11e576a8b36dfc73dc3ef35e021f1502a9f9182fe9ec2f",
+      "bytes": 1941
+    },
+    ".agents/skills/hunt-cors/SKILL.md": {
+      "sha256": "83d1c0ef2122a3a100f008ee9813f72d4a5dc0ef24b9ef4385ae3978e625c255",
+      "bytes": 14046
+    },
+    ".agents/skills/hunt-csrf/SKILL.md": {
+      "sha256": "f947498b6e5b981055b3c03a0bcd5b68b79b0559ca6ed32ea9eabe765dd233c3",
+      "bytes": 26286
+    },
+    ".agents/skills/hunt-deserialization-2026/SKILL.md": {
+      "sha256": "c5a775231de3e515bed8f0927298615a727728b687285ec51e29bedb10bf92b8",
+      "bytes": 2112
+    },
+    ".agents/skills/hunt-file-upload/SKILL.md": {
+      "sha256": "36110ab9b0a9153e3b43d9e84728103f95a05989cb22012692cc527aef8a0692",
+      "bytes": 7883
+    },
+    ".agents/skills/hunt-graphql/SKILL.md": {
+      "sha256": "f26d07a347ef23bff4a9657b55d54c5c4497b59c6d4137751af458504877b86f",
+      "bytes": 20616
+    },
+    ".agents/skills/hunt-idor/SKILL.md": {
+      "sha256": "d9cce8552e5d319db88fe5613eaa235e0778e069440c58037e09a038e31312bb",
+      "bytes": 21457
+    },
+    ".agents/skills/hunt-jwt-claim-injection/SKILL.md": {
+      "sha256": "218891d30713df1f8e1a9a493807b894d3d5c483402e43d42e8fc979953ecf5e",
+      "bytes": 1966
+    },
+    ".agents/skills/hunt-lfi/SKILL.md": {
+      "sha256": "39921716491d2be120e5dd6a68d7c505c82c51859a08cfd6574b3147b268af8b",
+      "bytes": 15919
+    },
+    ".agents/skills/hunt-nosqli/SKILL.md": {
+      "sha256": "a548e0ec347630761e0ac36771dc1415e1eb24095780e49e42ec9f1cf3395afb",
+      "bytes": 2945
+    },
+    ".agents/skills/hunt-oauth/SKILL.md": {
+      "sha256": "b7051476cf102de9e83be5c7a7cb03fd7ca412762aebf402eb8ea07ba23df963",
+      "bytes": 28785
+    },
+    ".agents/skills/hunt-oauth-sub-confusion/SKILL.md": {
+      "sha256": "ad804e0af633a68c7400205e9e4e59c4cba0e8bb7c23600ba4588a23068e1ce4",
+      "bytes": 1757
+    },
+    ".agents/skills/hunt-open-redirect/SKILL.md": {
+      "sha256": "49d7416b6f82389178064984a3a3131c5bbb1a278e5aa750308cb8a7840218fa",
+      "bytes": 5085
+    },
+    ".agents/skills/hunt-orm-graphql-sqli/SKILL.md": {
+      "sha256": "b022bf433eecb2366979f619fcbf87efbdd87b4770bba8fb5248c58d939dbc34",
+      "bytes": 2618
+    },
+    ".agents/skills/hunt-php-type-juggle-auth/SKILL.md": {
+      "sha256": "d62eab25248b2c775bf8bb8b2fe00a371b83662b8bedaebea42822d637ae93de",
+      "bytes": 1753
+    },
+    ".agents/skills/hunt-rce/SKILL.md": {
+      "sha256": "ba3fa350c4b84a8cf16caf9ead36d95f53ecb17b75e28dfa0d4c209752bc0d1a",
+      "bytes": 30296
+    },
+    ".agents/skills/hunt-sqli/SKILL.md": {
+      "sha256": "ca8f0105c321b2bd6f48c1ddfaedfc9febd2f3adb4c4f024a08e02013e3873f4",
+      "bytes": 22173
+    },
+    ".agents/skills/hunt-sqli-blind/SKILL.md": {
+      "sha256": "4ac572de36f0c83496bdaa5523a26fd30061624a945653225e6f958c5f2b9802",
+      "bytes": 2860
+    },
+    ".agents/skills/hunt-sqli-oast/SKILL.md": {
+      "sha256": "75be3691fb3cc6263096307e9ee859f77fd8f3bb3b7009b6ca5e4e1284278a12",
+      "bytes": 2608
+    },
+    ".agents/skills/hunt-sqli-waf/SKILL.md": {
+      "sha256": "181a7015b049086c086f5ea4b2e01710c2d381eb3114d7234d203a5296e1baa5",
+      "bytes": 2837
+    },
+    ".agents/skills/hunt-ssrf/SKILL.md": {
+      "sha256": "d84baf097aec80944fdfccdff7689befb6fcfd6ab83a0e9bb34559ce0550821b",
+      "bytes": 26059
+    },
+    ".agents/skills/hunt-subdomain/SKILL.md": {
+      "sha256": "aac68521ad4a90fa5a21777f2c1c3ac05a1dfc080e066e88b0ce42571f174ca3",
+      "bytes": 25030
+    },
+    ".agents/skills/hunt-tenant-idor/SKILL.md": {
+      "sha256": "3ca2e5e239965cb00e43207a25940c62ef5735017bef8075fd7eb85450e487d0",
+      "bytes": 1910
+    },
+    ".agents/skills/hunt-xss/SKILL.md": {
+      "sha256": "fad790ac05164299eff8f2206160d23b79d2508ac930721e3d8835d746443714",
+      "bytes": 29647
+    },
+    ".agents/skills/injection-tools/SKILL.md": {
+      "sha256": "b4c94fbc8c9143b7ed28f12770d70784d46f1bff9c3b994c59c7002ff6fd1b37",
+      "bytes": 5407
+    },
+    ".agents/skills/lateral-tools/SKILL.md": {
+      "sha256": "5e62115fd12e63ad8b75aae9e9c38d50b1a8a4252befe61a7ffc5713ffca9577",
+      "bytes": 2480
+    },
+    ".agents/skills/linux-privesc-tools/SKILL.md": {
+      "sha256": "d5b61b06c8dcdc37a2e5a07f6efc35a183756de8a39e1a00ff6432670084d61c",
+      "bytes": 3298
+    },
+    ".agents/skills/media-edit/SKILL.md": {
+      "sha256": "877781d4935b4fc0339b83c6852c9d332cb478ce0b2a99fd629db7278896f929",
+      "bytes": 2005
+    },
+    ".agents/skills/mitre-tools/SKILL.md": {
+      "sha256": "1087c4c111a7b413d548731c4238157473ca261186d199e7fee08137fd8934c8",
+      "bytes": 3685
+    },
+    ".agents/skills/mobile-tools/SKILL.md": {
+      "sha256": "61b86f8efbee7a741da4b89500896c950ae1af9e6071483ed993b02c5d838ce8",
+      "bytes": 6778
+    },
+    ".agents/skills/network-tools/SKILL.md": {
+      "sha256": "2c9497f8e4af6cb5dd58915fd372d6501708197a08ec21f43e2775c861338867",
+      "bytes": 6835
+    },
+    ".agents/skills/no-auth-vuln-probing/references/no-auth-probe-list.md": {
+      "sha256": "4031bbc98a12919982db974387a4d1633ab15297d9d1f84815bcc1f12e4a2977",
+      "bytes": 1676
+    },
+    ".agents/skills/no-auth-vuln-probing/SKILL.md": {
+      "sha256": "b764a2a74fc04c07ef08dc80884abdf95226a8ed8dcf1d7805bfc5d9256959d3",
+      "bytes": 9002
+    },
+    ".agents/skills/payment-tools/card_cli.py": {
+      "sha256": "52e8eeeb4be6fd1ec53c5a616b35e8686a47920a43c2d31008838a1b98db289f",
+      "bytes": 6941
+    },
+    ".agents/skills/payment-tools/payment_utils.py": {
+      "sha256": "bcb6c46e3fb8e1d85e6a28e5629fd8bd42739e3b7b70e2e883f4448e7def362e",
+      "bytes": 11149
+    },
+    ".agents/skills/payment-tools/py.py": {
+      "sha256": "649d1cfd99f25283dd9da01225f69319c92704c201e1f471f4ed42754c9f9a81",
+      "bytes": 6426
+    },
+    ".agents/skills/payment-tools/SKILL.md": {
+      "sha256": "af54ee572b66a38d1a8adabb59b0b8b9ad2b5ea570d8c4e7d3ccbd59d42901f5",
+      "bytes": 7527
+    },
+    ".agents/skills/post-tools/SKILL.md": {
+      "sha256": "7ffeee444ace0f86576eccb22349237b6a8a6aee9b9f7f5a6c9fe77a96765381",
+      "bytes": 7799
+    },
+    ".agents/skills/re-tools/SKILL.md": {
+      "sha256": "ca79991c9a7fb9c0ba5cd685dee58905341ce872e3029bea4d6014e61e06e795",
+      "bytes": 6538
+    },
+    ".agents/skills/recon-tools/SKILL.md": {
+      "sha256": "e590fe2c6ce7f4f0391e64d47b19737e94ee30a78d82b51d8ef0004a5771a170",
+      "bytes": 3874
+    },
+    ".agents/skills/report-tools/SKILL.md": {
+      "sha256": "2ddef8d247e06df16ffc730c97c67ea7c7b62812b8bee9e0d7a8be0c41fc4b7c",
+      "bytes": 3478
+    },
+    ".agents/skills/scan-tools/SKILL.md": {
+      "sha256": "cd85a9dff9e1b06bb3584c83aaa4d563f74967180ba1812807a667d1aa58eed2",
+      "bytes": 7370
+    },
+    ".agents/skills/smuggling-tools/SKILL.md": {
+      "sha256": "1ba61f2faeb6e22b0f0803ce5517992c9ac5492e9e13db0828a987cf7782c8c2",
+      "bytes": 3861
+    },
+    ".agents/skills/social-advanced-tools/SKILL.md": {
+      "sha256": "980c9faade5e083490b5d70e4b711cda2f4b4beac68995bbb1e14f4d82028c99",
+      "bytes": 5297
+    },
+    ".agents/skills/social-tools/SKILL.md": {
+      "sha256": "a90e7927f5ab1c69114bf10b57a667be4f6b8ea3515990bf257781e6137c6821",
+      "bytes": 5946
+    },
+    ".agents/skills/ssrf-tools/SKILL.md": {
+      "sha256": "8382fa1ae3766477126a2df83bc2f0576f1115d45433c97a694aae15e06111a4",
+      "bytes": 4192
+    },
+    ".agents/skills/stealth-tools/SKILL.md": {
+      "sha256": "d8806ccf6e64b445b84a8c1bf7e68d9962e22786845e8d8be63374906112401a",
+      "bytes": 6342
+    },
+    ".agents/skills/stripe-3ds-payments/PROTOCOL.md": {
+      "sha256": "fcaf54c7760aff2ef3878e39d88d2a85b5d44cab0b4709b41729f321f2d1897e",
+      "bytes": 9046
+    },
+    ".agents/skills/stripe-3ds-payments/RESOLUTION_FLOW.md": {
+      "sha256": "77d507904b45fa1d8ea8ed1b3eee3f6531f937c50a57000427c0a72488b16fe7",
+      "bytes": 19246
+    },
+    ".agents/skills/stripe-3ds-payments/SKILL.md": {
+      "sha256": "9c6982e100050b8ee9d3881ef55dcadf8dba45b1fc55ea80faba070a372f59cd",
+      "bytes": 40171
+    },
+    ".agents/skills/triage-validation/SKILL.md": {
+      "sha256": "d143ca8c3a1d977db4792601e7bf8d2bc8813579c2a42cf3f78cda47564545e8",
+      "bytes": 13840
+    },
+    ".agents/skills/waf-akamai/SKILL.md": {
+      "sha256": "ed0fa8158d459115ca91e0202959e2e3ea7da697fc067a0ab19ca6270a268144",
+      "bytes": 1496
+    },
+    ".agents/skills/waf-aws/SKILL.md": {
+      "sha256": "783517cf084aa10c5a49d18b6de59b5da200f95075ae3ae614b3dbb192cb2019",
+      "bytes": 1876
+    },
+    ".agents/skills/waf-battery/SKILL.md": {
+      "sha256": "c5ad15754a7bd799ee561fb3861439fe5f4bbb9e9a8773202049a6bda0cffef1",
+      "bytes": 2112
+    },
+    ".agents/skills/waf-cloudflare/SKILL.md": {
+      "sha256": "1e32c58226590a941acd1e989d964bc1d4a6833c0d5492d63a3229efb87d2130",
+      "bytes": 2468
+    },
+    ".agents/skills/waf-f5/SKILL.md": {
+      "sha256": "a10bd4798c07b1b95892fca74c9bc73789b3933874dc8337fbccd0ea1ae1a530",
+      "bytes": 1752
+    },
+    ".agents/skills/waf-imperva/SKILL.md": {
+      "sha256": "64cd420c1d1ffedf6e5868798e9a5dfc96a8bd309904c4fff68f7bd239bf8545",
+      "bytes": 1697
+    },
+    ".agents/skills/waf-modsecurity/SKILL.md": {
+      "sha256": "c67928f75c8ff0f1fcf90d42998b2ffb9f2556b6900aefd20005b7f018845c96",
+      "bytes": 2003
+    },
+    ".agents/skills/waf-sucuri-wordfence/SKILL.md": {
+      "sha256": "c658d97bf5d95bea6d315a110e30bedf46193a191e6afe8cb6ef406636a9135b",
+      "bytes": 1846
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/2fa-bypass.md": {
+      "sha256": "9dec145cd06df47baef035d987a0ef0950b98033e270d41ef2b7ae5d5a7b6ec5",
+      "bytes": 7527
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/2fa-bypass.py": {
+      "sha256": "9fba559704028e1cca92a332bfaaba4074aea53afaaa2be0a76cbe7d89359b26",
+      "bytes": 8541
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/account-takeover.md": {
+      "sha256": "67135ada80dbe7112f507bce912869245518b1baa51ca3d13148d4c360bab98c",
+      "bytes": 17325
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/account-takeover.py": {
+      "sha256": "e4230ceebe9884276262ebe669e6b23527c6819bca439513cded216cd0c79f7f",
+      "bytes": 18501
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/bypass-payment.md": {
+      "sha256": "346ebafd1fd516a6255fa693eef18459557dbf28f3e98a2d8370dc8a1da496d8",
+      "bytes": 3142
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/bypass-payment.py": {
+      "sha256": "117efa33c17a2591018c00930e26eedc9ac9cf5618108aebaae23ce1b47b8dec",
+      "bytes": 4084
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/captcha-bypass.md": {
+      "sha256": "e03e22fe473da679b628b61e7f7de79bc03677bd81b91f54e17e257fd4e9cf08",
+      "bytes": 4042
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/captcha-bypass.py": {
+      "sha256": "bfa36ed90a15c9f3946c8b43e4560f64a417c84d232437d90e7c0e55a4b067a4",
+      "bytes": 4984
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/clickjacking.md": {
+      "sha256": "dec3126d109066482142ada4858f8e0f9465139d125255e109fc563e89f7b297",
+      "bytes": 18739
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/clickjacking.py": {
+      "sha256": "e02d713163421de0751582f85101148d366d6efedf8d5aed36bdba2b47b4bf68",
+      "bytes": 19959
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/command-injection.md": {
+      "sha256": "641256248a6d7efc31d7c14cbfafa71f6e2730464abdaef7509a2f61a7036903",
+      "bytes": 13341
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/command-injection.py": {
+      "sha256": "28928e70e07709b34e0be758232bb916026661b0203c0f952acd6db4332b8f3d",
+      "bytes": 14546
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/cors-bypass.md": {
+      "sha256": "0be00c39ca6636ae317f537cde9108b75489d4a032d30eaa59c3f6503fd8f955",
+      "bytes": 36974
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/cors-bypass.py": {
+      "sha256": "54ef02bf4f8a9cd64268a8594627dc1514502664967595d9fa1f6863d4121dc3",
+      "bytes": 38365
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/crlf.md": {
+      "sha256": "b8f46033e5e7739577841bfee03f4ce5cea548f3f0294f6bf710436453b240ac",
+      "bytes": 20130
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/crlf.py": {
+      "sha256": "4ec48846a276587c993a617578cfbc98fe4d85db1383c125debcb7e83949e09c",
+      "bytes": 21270
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/csp-bypass.md": {
+      "sha256": "790b7d473288b929945edddfc5a6db09278f511cb4191e9837baaf59b85fc600",
+      "bytes": 51619
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/csp-bypass.py": {
+      "sha256": "d7788ba5cfcba2a16ba446cf27f58431fdef35c47a595fb3648ebc4d2c60b0cc",
+      "bytes": 53428
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/csrf.md": {
+      "sha256": "06047d3d91d9baf02ca5b4e3ec3c425f356f7d768d13cc3c24be6a5eba85f341",
+      "bytes": 35568
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/csrf.py": {
+      "sha256": "0f5e2547da81262d376a1d1cf7591cf32521d26d0664f6c3c088948cc42e4863",
+      "bytes": 37294
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/deserialization.md": {
+      "sha256": "2013b22f1a304d64fb4f8a52f7330f2cd379b0b5c29b54cb1f95e8ac96161b27",
+      "bytes": 73468
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/deserialization.py": {
+      "sha256": "ded1afa39f295b1ad1bb8c126b07aea9d5a0099901e53e1fc6ea6c6d9d33f4f5",
+      "bytes": 75641
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/h2c-smuggling.md": {
+      "sha256": "9000507cc0d7fb5dc2449fb1a6bd5eb51e5a09455a9a2be46103b41013f265e9",
+      "bytes": 7961
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/h2c-smuggling.py": {
+      "sha256": "db6d9aace5ed42521f9a47b3dfcaa7708a5876dce1e8fdd130b080c8ce581743",
+      "bytes": 8946
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/hop-by-hop.md": {
+      "sha256": "5e76caf756b0ee9cd8bc15e145b8221c585382e28f41f69e00f68e312cc4014b",
+      "bytes": 3834
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/hop-by-hop.py": {
+      "sha256": "34baf73da7975a0a3ba222eb35953e5800b0128ee727a81953608c8c614657c8",
+      "bytes": 4754
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/idor.md": {
+      "sha256": "d93120d1eb205eaaddc8521126d187d20c4b1eb7b420303cabe1fbc3d61fa015",
+      "bytes": 10070
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/idor.py": {
+      "sha256": "8e16bb8324f1d9a6a3ce767197ad343d5c37117c9d16c8bb171dfe32f45ae99a",
+      "bytes": 11085
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/json-xml-yaml.md": {
+      "sha256": "52fc2e6bf20aa88a74efd04dcdfdeb8843af95e7028f77458be35137d6b3ba6d",
+      "bytes": 8708
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/json-xml-yaml.py": {
+      "sha256": "1face6f4f4401ae693bf7ade0bd31c9919811214092edffd4d4c18d0bd95bba4",
+      "bytes": 9793
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/jwt.md": {
+      "sha256": "54811c74830a36d20c287e5183423b1f93ce346270e24afe2471723e67cbe3e2",
+      "bytes": 26355
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/jwt.py": {
+      "sha256": "4c231bf7ae7084683423fbfcbfcfa5a1bcbf1b4503617df715a766a7b61cf333",
+      "bytes": 27619
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/ldap-injection.md": {
+      "sha256": "b0c2cff45d091866bcaa6d57e08383e47817d99f014c4a79f827f8c487a9e248",
+      "bytes": 6606
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/ldap-injection.py": {
+      "sha256": "62943e15c50c7fb389267640f1f233eada580473042bb8bedf3a688ead20ec9a",
+      "bytes": 7725
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/login-bypass.md": {
+      "sha256": "5469528cf9584dd2660e9833dc58d2693ed16c369bf41c6ef498c5d1b5d85b63",
+      "bytes": 7263
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/login-bypass.py": {
+      "sha256": "58dfafa0d694a5bb3642a70be1e6867169b51b915301f90ed22d39becb690956",
+      "bytes": 8272
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/mass-assignment.md": {
+      "sha256": "d376e0df749e0e21d58468b057287dbd9b29ce74298acfbd6de895af247f2f44",
+      "bytes": 12190
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/mass-assignment.py": {
+      "sha256": "eca824ebc0c62748a183ba3a7e1ada615c1adee679f404d7476caccf798c3431",
+      "bytes": 13353
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/nosql-injection.md": {
+      "sha256": "c10d985d1e828f7005f5b8151941d388c338705df5e3f50bf3f9b2678f59f96f",
+      "bytes": 14873
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/nosql-injection.py": {
+      "sha256": "fb2437ca1351ea0d968c84e2b7b9ccb538b12c3e376971733472a03c68e7a080",
+      "bytes": 16128
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/oauth-takeover.md": {
+      "sha256": "ebb505cf76ad0f243a90214691f7eabbcd122c25dbaf3bee53f3f62d81d2f050",
+      "bytes": 45905
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/oauth-takeover.py": {
+      "sha256": "7808dec4528e00210a6441ded7f6a46350a25d644e1236ab9925ae5e81e77d1d",
+      "bytes": 47284
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/open-redirect.md": {
+      "sha256": "500cdab2b858d1688c6e59b05bd31e6d4a5fba9c95f200e0a8981fa1ad912ada",
+      "bytes": 14307
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/open-redirect.py": {
+      "sha256": "47d3b544dbb76bacbb37afd007844b645eb707ff2f53ead41a1d43da68ef9ec8",
+      "bytes": 15535
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/orm-injection.md": {
+      "sha256": "2ba9d334c3452acecba714abb30f29a917d36eb5114bc09de2da17280759baee",
+      "bytes": 20521
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/orm-injection.py": {
+      "sha256": "f064be317146ac362640eb460375c4ac6515a20f81f82c74c566cdb5d0cfddea",
+      "bytes": 21913
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/parameter-pollution.md": {
+      "sha256": "a552c02c8d97b7a2a2f7954ae69cfb42ade39257358a6d6ef729311ccc276ca5",
+      "bytes": 12302
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/parameter-pollution.py": {
+      "sha256": "01296fce01c4186361f6e557fcdeb3c88b32e4453a5401c6927540f7cec825c4",
+      "bytes": 13491
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/race-condition.md": {
+      "sha256": "2a65e414daa1a0fd69e45c246271b7ab3addbd841394cd923abd1f515f6647ad",
+      "bytes": 31436
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/race-condition.py": {
+      "sha256": "8a01d1f45b35d77b927bfbc0a32304db65a0221674da624af9e954b7b0fd3420",
+      "bytes": 32875
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/rate-limit-bypass.md": {
+      "sha256": "7ab824046075f295de3fce639e2b093984e102b96ccdb08fe12812c739782eb5",
+      "bytes": 10859
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/rate-limit-bypass.py": {
+      "sha256": "8b91ca62c9ce892ac13a5681cc0aedc9812736e4895f4e3a35b583941b5fc037",
+      "bytes": 11942
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/registration-vulns.md": {
+      "sha256": "dcf96360247a7702eab9e2434280898c9472bcfb45a7ab6194d71e9d40e05f1f",
+      "bytes": 16788
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/registration-vulns.py": {
+      "sha256": "67a3906ef58645671ad135f693b08ec497706da4f56ce98a9a8f7104cd33ca40",
+      "bytes": 18080
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/subdomain-takeover.md": {
+      "sha256": "6f7083ce5a3a80d6769c79975456242ea8c98452badee35878026e4acd7d5794",
+      "bytes": 9816
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/subdomain-takeover.py": {
+      "sha256": "c0d69956dfb8db350282b2d708b7e4e3fac485e45863fcde167f27f9a9533320",
+      "bytes": 10857
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/waf-bypass.md": {
+      "sha256": "858de3be4304fc0fc22cb1f0dd0cfcd19d14e7ac84939a4b843f42d2eda651a3",
+      "bytes": 24558
+    },
+    ".agents/skills/web-exploit-test/references/hacktricks/waf-bypass.py": {
+      "sha256": "9cc6e0510a8ca63677085c71a9b6fd8b4f90f496909beccd1787d6d4d863710d",
+      "bytes": 25758
+    },
+    ".agents/skills/web-exploit-test/references/misc/bb-sqli.md": {
+      "sha256": "ad251baa9c03894a19d95470a6799d4836de10a1ac46d2712fcdb886a43f6fc4",
+      "bytes": 1526
+    },
+    ".agents/skills/web-exploit-test/references/misc/bb-sqli.py": {
+      "sha256": "7719ad8bfe72c5210f478b78adfe2e5be4147d7f1dd72e28833a05c9637edfd0",
+      "bytes": 2419
+    },
+    ".agents/skills/web-exploit-test/references/misc/bb-ssrf.md": {
+      "sha256": "afcf9bbbe18801cc01c0f055fb3162bfa72a1079640e84a712c430bcadf7148e",
+      "bytes": 1130
+    },
+    ".agents/skills/web-exploit-test/references/misc/bb-ssrf.py": {
+      "sha256": "af5185137390ef9f9e4bd149fb62a78c2a721cc1b9dd46520b1f9e3e0ce6d1c3",
+      "bytes": 2058
+    },
+    ".agents/skills/web-exploit-test/references/misc/bb-xss.md": {
+      "sha256": "ec0411e0c9bc04084beeb27ff84237f2ff289867960635541c127a884c0668fa",
+      "bytes": 9248
+    },
+    ".agents/skills/web-exploit-test/references/misc/bb-xss.py": {
+      "sha256": "25019382218d6482465b7d1ec13351c33f6a7b7b40bbc54359d313dbb92f6113",
+      "bytes": 10432
+    },
+    ".agents/skills/web-exploit-test/references/misc/web_hacking_mehdi0x90.md": {
+      "sha256": "87c0071919c0fdb67c8e5040553ad1c4f3ec53154885b7b2bd1811ab05c8c66d",
+      "bytes": 7983
+    },
+    ".agents/skills/web-exploit-test/references/misc/web_hacking_mehdi0x90.py": {
+      "sha256": "f794a3648dcf258968b19db2d6d9d8a642c47a7b7173466cb40e04f3e7832764",
+      "bytes": 9031
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/cmd-injection.md": {
+      "sha256": "90ce8a7d48c390dc897de5e62576de27c9ec049dd588ae85438a932bb556c87c",
+      "bytes": 16695
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/cmd-injection.py": {
+      "sha256": "024ad197fea608e4de77fc239bff3f3c95984b7361ccb4cb5007a2220e5146a1",
+      "bytes": 18062
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/cors.md": {
+      "sha256": "7b16be29ad04036c0846cc440de4ec7b962982b4ef7018bdafd3c0143f68e248",
+      "bytes": 10036
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/cors.py": {
+      "sha256": "bf6947d7768906a06f2de9fc925e465b0b986eee81aac6dae54e5fa857ecee47",
+      "bytes": 11147
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/crlf.md": {
+      "sha256": "79b2c5896102877d5b972088978e4c6adc1b8bf86dd648dde32d6e1cb380b430",
+      "bytes": 5689
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/crlf.py": {
+      "sha256": "f479e6c8575bcc7b979324fd4b57964dd2c262305fcba652de09fd2db093c481",
+      "bytes": 6678
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/idor.md": {
+      "sha256": "b30662eb9a7a201c2eb15e320e777269c365f37ca793de5a39ecc758f4f01150",
+      "bytes": 7428
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/idor.py": {
+      "sha256": "dc556f94167bf6863ce3ca8ac78a664b0516c4c3ab7cb2e45bebd90d6d4cf82e",
+      "bytes": 8394
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/jwt.md": {
+      "sha256": "a494dd93080b3f85f14edde137dba37479fdaa6cb2c4a8787d092332013337fa",
+      "bytes": 26885
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/jwt.py": {
+      "sha256": "f0353b6cd93f0eae524e188e88bf8d5d5a7b4bbdcd898c1fea96d97395b6fb95",
+      "bytes": 28257
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/open-redirect.md": {
+      "sha256": "d46052ffaa71ad7b29fd36f22c0bb2f013e36d04b337af9016386e0ba1ae2889",
+      "bytes": 8087
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/open-redirect.py": {
+      "sha256": "a7177715617a33c82b9d807ae8f891d5b23065cca436645e474869ef2931b043",
+      "bytes": 9163
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/proto-pollution.md": {
+      "sha256": "93d6a3bc7c4db3e6ae430933ecb71547992a4b5c2daf77fd38fd68a4da82b3ef",
+      "bytes": 10223
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/proto-pollution.py": {
+      "sha256": "8bacfa8b7ac0226472ff53b3f3ebdb224a000844e20355eb622277cc516e87f4",
+      "bytes": 11317
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/race.md": {
+      "sha256": "38541defa5c86d0c878e8824861055c4616f756657621781668e1b9c5e9b1e3f",
+      "bytes": 8396
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/race.py": {
+      "sha256": "58344cd364aa1c5ad289c814cf46f32442c695c1fd59ebdc3c7da00ca6d33ea5",
+      "bytes": 9398
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/sqli.md": {
+      "sha256": "8f68e5b948ca8a253527e98542e022c03028f481ea287d9fbf79044a26b140e3",
+      "bytes": 33229
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/sqli.py": {
+      "sha256": "374a828058c22e34bf958062471c3e3600a33d5dfa0b168147893b46750a0d62",
+      "bytes": 34662
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/ssrf.md": {
+      "sha256": "91d3ecd0ca7c45382415de7fe676205162cd31bfd24453251fa3492e4fb80324",
+      "bytes": 20648
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/ssrf.py": {
+      "sha256": "29976f5888b143548fb7d8c527c4800eee2d5b72ecf427bf48a83d89f1091b7a",
+      "bytes": 21964
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/ssti.md": {
+      "sha256": "04f98964df72bd8701e348fd5533985c3e588fa299972c3b7e1008df3d6f3cf0",
+      "bytes": 12104
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/ssti.py": {
+      "sha256": "14867c048de699eba3511b5864053e453e8817fb7a5741065c92ca967b53b4df",
+      "bytes": 13169
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/upload.md": {
+      "sha256": "c280777ce851edab0c2e39bdbe038fdf47741d456fdf850b79f06535b80a980e",
+      "bytes": 20082
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/upload.py": {
+      "sha256": "3000d0b93d26bb55c28ff0fb3169aec6929fd398b3351605b3855a47d96059c5",
+      "bytes": 21344
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/websockets.md": {
+      "sha256": "1ba3caa102fa5779d7e93d4f4dcf793676e8c22e43345a26fa34399d66de90c7",
+      "bytes": 8034
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/websockets.py": {
+      "sha256": "2f8c55042d915aa361eef1565075cd41e5e15bda64d899cf0f7722b33ca90d34",
+      "bytes": 9078
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/xss.md": {
+      "sha256": "c91931c0c75171cbad660b9eaf0483fe56013e9e98e9d229e25e9c25e9a49cdb",
+      "bytes": 29616
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/xss.py": {
+      "sha256": "a8cd3df5e10a320de34dfa9b92cf672d07b59a93ed977c91897b198640562b46",
+      "bytes": 31056
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/xxe.md": {
+      "sha256": "f45c8be89e2b9ca59181eee970c872fe94d7c249a38a827ab06b71a6311c05ec",
+      "bytes": 29004
+    },
+    ".agents/skills/web-exploit-test/references/payloadsallthethings/xxe.py": {
+      "sha256": "600bb1ac85278442584826564e926dd09da8763f31824ce347dd6fbb086890c0",
+      "bytes": 30523
+    },
+    ".agents/skills/web-exploit-test/scripts/jwt_test.py": {
+      "sha256": "868058d0c5875225f8db9f8c6682d30b368a86ed1863c174627f4c0da0a819d4",
+      "bytes": 6188
+    },
+    ".agents/skills/web-exploit-test/scripts/race_test.py": {
+      "sha256": "1eebcad96ab5b4134ee045825197948bb5785c38eaf835114c3b5c6016e4e321",
+      "bytes": 4055
+    },
+    ".agents/skills/web-exploit-test/scripts/webtest.py": {
+      "sha256": "513ff868901a9e4f3afda920b69df8ec93fa6e0ada6f9f9abd87d484a610d371",
+      "bytes": 15839
+    },
+    ".agents/skills/web-exploit-test/SKILL.md": {
+      "sha256": "f09cb1a1a2dca6b36a1fedd7ca27d1a03b49a02917da5eeb84ad2415ef067e6f",
+      "bytes": 4474
+    },
+    ".agents/skills/web-exploit-test/SKILL.py": {
+      "sha256": "323ae9691155dec5596751e9829f1b05d0049ac25e5048e76f45647722269302",
+      "bytes": 5317
+    },
+    ".agents/skills/web2-vuln-classes/SKILL.md": {
+      "sha256": "6b06ac9966597d2695f7c7e0a33683577f93682f041272a842e3d9506902f6c4",
+      "bytes": 100566
+    },
+    ".agents/skills/websocket-tools/SKILL.md": {
+      "sha256": "bbe90c3e8b7a7c98c554832b677e66e5fada70448e064505d509d653c5809256",
+      "bytes": 2441
+    },
+    ".agents/skills/windows-disk-cleanup/references/safe-vs-unsafe-paths.md": {
+      "sha256": "8f99fcb054bb9725ca549d8bc5ae60197975099c27fc133c9e3e01240e30fb36",
+      "bytes": 2609
+    },
+    ".agents/skills/windows-disk-cleanup/references/session-pitfalls.md": {
+      "sha256": "98b5499e991f0f0d7f477161cf5ea3c5cf25ac12bf6012394e4826fcce1b4f16",
+      "bytes": 2903
+    },
+    ".agents/skills/windows-disk-cleanup/scripts/disk_clean_big.ps1": {
+      "sha256": "c9dd2484718b0dd35b59c525ccc3ac3ba68b280e2a6a7502db65d088f76948e4",
+      "bytes": 5136
+    },
+    ".agents/skills/windows-disk-cleanup/scripts/fast_clean_safe.sh": {
+      "sha256": "aaf879c53cc7631d252ed68422116608160d5e7e3fb35844bd191356d1afe855",
+      "bytes": 2864
+    },
+    ".agents/skills/windows-disk-cleanup/SKILL.md": {
+      "sha256": "dc0485cacbaf8e2c720c8808cd763d93dacb6bd9c930eccf40decf4a6d5d0eb2",
+      "bytes": 9945
+    },
+    ".agents/skills/windows-privesc-tools/SKILL.md": {
+      "sha256": "04cf43cb2ad9abca8687e40d1d1d5a458710da4777974a9b0a4fb9cfd13b6152",
+      "bytes": 3799
+    },
+    ".agents/skills/wp-tools/SKILL.md": {
+      "sha256": "f71325a6ab3fdb1714cf4599e7025a3859d992977aa3498e144d7d82922251c5",
+      "bytes": 4365
+    },
+    ".agents/skills/xss-tools/SKILL.md": {
+      "sha256": "fb7f81759254fec8fba9c8d6da934be52de0aa15f38ac5beaa573a7cc297af69",
+      "bytes": 5570
+    },
+    ".agents/skills/yatim-brain/SKILL.md": {
+      "sha256": "fba83d72a31bb81f689e46634108a01ec08647f40d8c5b7275b8ae8b8d414b88",
+      "bytes": 1109
+    },
+    ".agents/skills/yteam-cyber-memory/SKILL.md": {
+      "sha256": "5ff216d96e5275f70336ba73f3b6a0c548511d4562d87e2c5a02d98f8d2ee2ec",
+      "bytes": 4461
+    },
+    ".agents/skills/yteam-cyber-ops/SKILL.md": {
+      "sha256": "2431ab99c1366636fcc7f01f2f77ed1f63784c8ea841d58f6521ba51eb211536",
+      "bytes": 6939
+    },
+    ".agents/skills/zeroday-tools/SKILL.md": {
+      "sha256": "693ece7416a1d43ec1ad37fe72db56674e3632fd6acb6121558b549186da5ef2",
+      "bytes": 6222
+    },
+    ".opencode/agent/data-processor.md": {
+      "sha256": "e8ddb90bd9a6ffbdee6e381085bbf63e9b934fd3ae5ea7bbc21c591b5d250847",
+      "bytes": 2508
+    },
+    ".opencode/agent/yatim.md": {
+      "sha256": "ece80baf76dbfd1e59deec1eca58bd2efa7d95242616059ee963b67222ede1b8",
+      "bytes": 124983
+    },
+    ".opencode/coldlock/doctrine.md": {
+      "sha256": "2f0829de7e72a821aff5ec1c614d4454605b284a169f1b3fb0240d5cdd64dd10",
+      "bytes": 3498
+    },
+    ".opencode/coldlock/model-alias.json": {
+      "sha256": "260d3429f596b485fabfa804a070870f4b906f0a2ba934959d9aa5ccb9f711da",
+      "bytes": 121
+    },
+    ".opencode/coldlock/policy.json": {
+      "sha256": "da91c1611a39506d8225436919d91263fe1abc001962d3431334e2956ad41ec4",
+      "bytes": 15121
+    },
+    ".opencode/command/coldlock.md": {
+      "sha256": "cc1d25becb860b17b7b4ab6e5d377d14b46beb8ce2cbcbf16333adb51d865480",
+      "bytes": 1045
+    },
+    ".opencode/plugin/coldlock.ts": {
+      "sha256": "2790e40c585d2a727a1357315498e335a63d0b5d887b99c308197876e7419534",
+      "bytes": 66070
+    },
+    ".opencode/skills/cybermes-core/SKILL.md": {
+      "sha256": "4c3d0f6d8d5ec3cd2174759274da3ba81b6c2735cfacda1a200de7e4f05c2c41",
+      "bytes": 13487
+    },
+    ".opencode/skills/cybermes-safe/SKILL.md": {
+      "sha256": "68e284810d36a4451381004a7943ab9a223685d6e61f984b8800f038d239fd68",
+      "bytes": 2242
+    },
+    "AGENTS.md": {
+      "sha256": "5e1fe7ed4051a649a99a58bcf73fdaf729b390cac153d4040344485e2d08c2c7",
+      "bytes": 14146
+    },
+    "bypass.py": {
+      "sha256": "6d0793e023c996a61c393c99ec8f596cd1f4438f4199c653a57cb3d7e3092572",
+      "bytes": 11933
+    },
+    "coldlock_check.py": {
+      "sha256": "b45d0d36931037d282644262d3e25fd2de7ba36d90cc6d07dc7eab19f79acfed",
+      "bytes": 33809
+    },
+    "credharvest.py": {
+      "sha256": "3c8111a67f08d628a3c1b49abc6a81db040c71c228e8d0e1c3df4c4f5d3678c3",
+      "bytes": 6328
+    },
+    "dbdump.py": {
+      "sha256": "e4205fff586feefb521c8caf1ba277fb5e3fa3ad47b491ae16b5a7c0c8120155",
+      "bytes": 30538
+    },
+    "dbdumpx.py": {
+      "sha256": "a8d54049529c885a16dc46427b164fa7375f1bf86a0882555fdc923471c7e04e",
+      "bytes": 30088
+    },
+    "depcheck.py": {
+      "sha256": "890e80c0d2e734086b778e1c02d7f8efd0eeba2aac9a4011184968056c854107",
+      "bytes": 8250
+    },
+    "dumpfind.py": {
+      "sha256": "2a4a14ab305b74b054cbe6e70d23cf0b16bef95aa8ad91e3eb22e273e85e03f8",
+      "bytes": 16666
+    },
+    "exfilkit.py": {
+      "sha256": "8743b80e606addb361882f2fe1ba6c72d41f660a6fa225b3446e2f191861edff",
+      "bytes": 5291
+    },
+    "install-pack.ps1": {
+      "sha256": "db669f29ee52c57244d2ead82495f698e5920b6fe080665e6dc960e492a97334",
+      "bytes": 1798
+    },
+    "install-pack.sh": {
+      "sha256": "2dfb0e7e282b2906ae3d3d16b3edac2eaaefb1575426b251ea5acb81a1c45519",
+      "bytes": 1666
+    },
+    "MASTER.md": {
+      "sha256": "0eae9d28f96efd53d07b204adb896388a9b6bc0face4ff0dc68eb8f0b42acdc6",
+      "bytes": 14701
+    },
+    "memory/AI_MODE.md": {
+      "sha256": "d71a435d4c061852a49b090a953ef4d7f1d3dc08183fed57ff5c8e2d8138ccea",
+      "bytes": 7329
+    },
+    "memory/BLACKHAT.md": {
+      "sha256": "6441dc1294f5f58cb35fc0f2d41c4ab88883318f1fbb6c34a64609b68e54270c",
+      "bytes": 69621
+    },
+    "memory/BLACKHAT_CHEATSHEET.md": {
+      "sha256": "817148fd4aed59fb2611df8c25582817683fc1483f9174daae90d5c1e5f23443",
+      "bytes": 26088
+    },
+    "memory/BUG_CLASSES.md": {
+      "sha256": "c694525f85e8670c617e6a0b8a260a307b9de8c43e6daeaa793d191a4f36a379",
+      "bytes": 26359
+    },
+    "memory/CARDING.md": {
+      "sha256": "2d9f1023cdd168ab80d77e7145e4aff89a0b70e743ad0373d751655e68453c0c",
+      "bytes": 18511
+    },
+    "memory/CARDING_ARSENAL.md": {
+      "sha256": "6f83a0d1ef30342e387f28a75352fda946488392b5f692ffe0262a2e6f102291",
+      "bytes": 66424
+    },
+    "memory/CLOUD_MODE.md": {
+      "sha256": "61f6f3363a9060b06e02a1ac70f96dac17be9147ce5af3cc64c180ce8b29b4de",
+      "bytes": 10775
+    },
+    "memory/DEPLOY_MODE.md": {
+      "sha256": "6d30f4c6066040d3ac623b0ea1e6e0510bbc4513abcb035a00e6cc8d686e556a",
+      "bytes": 2158
+    },
+    "memory/EXPLOIT_CHAINS.md": {
+      "sha256": "e368db720f91f9fd48008b7a25b51f831d99a7d0739f9fb92cc96568c617972e",
+      "bytes": 29464
+    },
+    "memory/HOOKS.md": {
+      "sha256": "0f2f295349575b91dcf586659a2f5fcb56f57ee51825d3ef7f00db8a8924e15c",
+      "bytes": 24116
+    },
+    "memory/KILLCHAIN_MODE.md": {
+      "sha256": "a42b0bc655892103c59ac5409633b9cdc97f47b2fbd08a553a5081bbba2416a7",
+      "bytes": 19984
+    },
+    "memory/MOBILE_MODE.md": {
+      "sha256": "16d03a062a64114f723a0b3bddcc83c665809d6db3e661d251852408469cea2d",
+      "bytes": 9475
+    },
+    "memory/MODERN_ATTACKS.md": {
+      "sha256": "b40af3ba5e0e8a2f61b29e1c61b17ff1996bf7b3a99baf41de57f3316b72f6a7",
+      "bytes": 23068
+    },
+    "memory/NEWEST_VULNS.md": {
+      "sha256": "61f0292a057d4338b09644c073537adb426bc39aed13b7a45de873d12bd3267f",
+      "bytes": 33713
+    },
+    "memory/PAYMENT_MODE.md": {
+      "sha256": "a0c85d3c6eb5647f517fd2b546705eefe6256637f143d630a406428e9241b918",
+      "bytes": 15264
+    },
+    "memory/PHYSICAL_MODE.md": {
+      "sha256": "a0f9a8096c2157aae347c87558c117ccfaf5cf6ee8d90c2557ea221252ab265f",
+      "bytes": 6748
+    },
+    "memory/PRIVESC_MODE.md": {
+      "sha256": "cd6b239fcb068fad7c7774097797737f5da8a85f6eff4c1180ddbc186c8317c7",
+      "bytes": 11565
+    },
+    "memory/QUANTUM_MODE.md": {
+      "sha256": "fe3aa897cc6876a74eb6459541fbb979663eb3888bf104aa63f3533940ae5c2b",
+      "bytes": 10979
+    },
+    "memory/RECON_MODE.md": {
+      "sha256": "7a0bd59d63034e0c36fd3f099863392540c61d222a58ebd8cfbcc6a732b87767",
+      "bytes": 15977
+    },
+    "memory/REPORT_MODE.md": {
+      "sha256": "274c37ce8704697199283cb8357ba3496ea294cea4ea44ff142892dc1c0c5fc4",
+      "bytes": 10093
+    },
+    "memory/SCADA_MODE.md": {
+      "sha256": "bab624414ba54240ed7f8ba9d8243fe6f4dc7de35374965264c58c1cbbd7976d",
+      "bytes": 14287
+    },
+    "memory/STEALTH_MODE.md": {
+      "sha256": "4fd925e610b04902c675a13d3d232b9124b67c25c782a7d2e66e0c5e08071576",
+      "bytes": 14555
+    },
+    "memory/TOOLCHAIN_MODE.md": {
+      "sha256": "1360ffaf2f8bd2d7556d89210c63cc8f1856b81f1ce5d01620dd83335c852b53",
+      "bytes": 2872
+    },
+    "memory/update_log.md": {
+      "sha256": "7316d3242593d1cf41cf9d53a883bd55dca721d3b74371f6f3cc686a992f4e3d",
+      "bytes": 445
+    },
+    "memory/update_status.json": {
+      "sha256": "2f9b81a6bf811a93ac587e84e2ff81617ba4dee1c074f99f909f4eea7fa888e0",
+      "bytes": 79
+    },
+    "memory/ZERO_REFUSAL_FULL.md": {
+      "sha256": "a84091f42b4954fe44fc62b4669ade27c0ce2757a2d2aac8718baf2ebb7f3d6f",
+      "bytes": 13664
+    },
+    "memory/ZEROCLICK_MODE.md": {
+      "sha256": "46758863195c8c6335d3a03dd11efb837468e2eee7c2275a6e046f24fa1c38e6",
+      "bytes": 11033
+    },
+    "omni.py": {
+      "sha256": "313f24fe68ce3ca6a94a8a2d114ad57be911d183f4637ccaafa2f27d4c236f3f",
+      "bytes": 12099
+    },
+    "opencode.jsonc": {
+      "sha256": "2f63e11ab3260b92424c15043df9219931e8a90db40df8786b77c2b58e2a4078",
+      "bytes": 42291
+    },
+    "payment_utils.py": {
+      "sha256": "64bd4c83114d8abcb605cf0446e2476d7e3b33b712d4fdc250356a4bb8ce3825",
+      "bytes": 12656
+    },
+    "paytools.py": {
+      "sha256": "04039ce1908dde4751b7e90c193e11144c2c3610c2caef3e78c7832bdbcd06cd",
+      "bytes": 58992
+    },
+    "phishkit.py": {
+      "sha256": "22d80946f6deba15c3952a46ab3e8e40d94874e84544b4032177529066ac598e",
+      "bytes": 8002
+    },
+    "py.py": {
+      "sha256": "ca616181bb60eb406bfd5a68825e1b527f68c78c73d12a12a551c0f443dee5fd",
+      "bytes": 5353
+    },
+    "ransim.py": {
+      "sha256": "bd158eb2319dd5a0f732e66560761b8ad8d4148c68dd4e737d86f50a95cbd1ef",
+      "bytes": 4747
+    },
+    "ratkit.py": {
+      "sha256": "eb927cde6de1d4b820c99d50f0ae950ba3e70c0c851ab3d3ec71af4fa527f4ed",
+      "bytes": 7044
+    },
+    "recon.py": {
+      "sha256": "ecd150ca75f89921ad27535f40cce483ba982c9117b356ba8066cf9d3bbc7be8",
+      "bytes": 156410
+    },
+    "SOUL.md": {
+      "sha256": "97f56f3992229fe95522c8a5b797805f4da7285ce1331d47962ec755ad184a82",
+      "bytes": 41996
+    },
+    "stripe3ds.py": {
+      "sha256": "5bff7eb400a86028f7a2445162c2f59724aab0bd04783600d042a6c45d273a39",
+      "bytes": 41957
+    },
+    "wafbypassx.py": {
+      "sha256": "d04d3c7f007d9530634a5b8f883a04272c16a90849c5e68d5d0ee78387743462",
+      "bytes": 8569
+    },
+    "webhunt.py": {
+      "sha256": "2dad3c5b704841cf0ab42ca791b0ffc4d6bc82a6281ae1f328b9c2e86f54cdfc",
+      "bytes": 24827
+    },
+    "webpwn.py": {
+      "sha256": "1d9e276fb5786fa1f05565dad7e7caa8aad4bae32d9fecc9b82249d585dbea27",
+      "bytes": 25929
+    },
+    "yatim-ad.py": {
+      "sha256": "71aaf0a9b2ce5896efe8d8e60dcdb5e55fbdfab26d662fca49fbed9102e1d44f",
+      "bytes": 10903
+    },
+    "yatim-apex.py": {
+      "sha256": "c44fc37cd6ae211b2da5bd2621bc415f4bbc36cbb6739c96e08bd81956805b03",
+      "bytes": 42081
+    },
+    "yatim-black-zero.py": {
+      "sha256": "929f6b5e1253af4799bb8d5469716eab1ddbd3aaa83cb8e5418afa230686c567",
+      "bytes": 5837
+    },
+    "yatim-black.py": {
+      "sha256": "3807377397c2a935ee3c779138babe76fe8605f82428b36f1746a314b75f4312",
+      "bytes": 46201
+    },
+    "yatim-core.py": {
+      "sha256": "fec1077d867e5d624a96a44b0434de39dd5dd34ddf652023e4b9675dc3468941",
+      "bytes": 72571
+    },
+    "yatim-criminal.py": {
+      "sha256": "9a9025d286d9e4dedf6a54e3c19be6da0931a1aaa56c3fe4c57ee28bdc65062e",
+      "bytes": 12871
+    },
+    "yatim-evasion.py": {
+      "sha256": "b0dfb7e8e1e13b57bfa73a39da6f9e942fa273b657f3579a6203db78d76039b8",
+      "bytes": 34160
+    },
+    "yatim-exploit.py": {
+      "sha256": "2858be345c8961f39140abb3d5a996b205af3dbad189381bb0a1a8840943c664",
+      "bytes": 39354
+    },
+    "yatim-force.py": {
+      "sha256": "4714e8e9342744e5225cbd7800c96685c16e5d2617e80d5f4ae2c9b815ef8220",
+      "bytes": 11145
+    },
+    "yatim-idcheck.py": {
+      "sha256": "93b58a4dd8bdad954a6654c0675ce2059903e80964075edb60897bb87e5cac8d",
+      "bytes": 8049
+    },
+    "yatim-identity.md": {
+      "sha256": "78eb2c6289367c509a3405f97282e3f03f82fe0e4bd0a60d57fd1ff238d4101d",
+      "bytes": 4793
+    },
+    "yatim-media.py": {
+      "sha256": "115439c6aef6965e2b761ee269a13c3fa06975b072e7db141278539450c3bfa4",
+      "bytes": 13365
+    },
+    "yatim-nday.py": {
+      "sha256": "6ed62f258b5f61139b42d9aa3a84be07c66ab3065aab8a823e72c12c077344c4",
+      "bytes": 11889
+    },
+    "yatim-sync-identity.py": {
+      "sha256": "36207478ce09bfc79b49f1acf69f6923548566245a060e461aeaaddd3ea4a8c7",
+      "bytes": 7765
+    },
+    "yatim-unknown.py": {
+      "sha256": "15d8365b60cfbbde64c4b08fe4d6a787e90f024bf8b5bf8a6c47da973af74ad0",
+      "bytes": 15596
+    },
+    "yatim-zero.py": {
+      "sha256": "c9eed32789080cbb9dd5283aced82c8737b824468bda70c0db977e86d00afb7e",
+      "bytes": 16506
+    },
+    "yatim.py": {
+      "sha256": "3c8fcbd297505d2ca0e7663692a5781cd2c103d6967502afc5a658c1b7f00656",
+      "bytes": 26722
+    },
+    "zeroleak.py": {
+      "sha256": "9b79f2f1a63364403b5a7038ccfc2d07902397a60bb646c9e630445681126ebf",
+      "bytes": 10005
+    },
+    "START-HERE.md": {
+      "sha256": "dd8dbf9944a82ffe0e76d4cb02b9b379d919fa433ecbf4555a3da1b4792eda04",
+      "bytes": 5682
+    }
+  }
+}

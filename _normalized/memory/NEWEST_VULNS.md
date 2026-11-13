@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/memory\NEWEST_VULNS.md

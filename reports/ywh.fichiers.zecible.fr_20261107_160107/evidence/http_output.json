@@ -1,0 +1,89 @@
+{
+  "headers": {
+    "server": "YwhModSec",
+    "set-cookie": "SESSID-YWH-ZECIBLE=2563f5f506bfd299e856ebf38a17d5c1; path=/; domain=.zecible.fr; secure; HttpOnly; SameSite=Lax",
+    "content-type": "text/html; charset=UTF-8",
+    "expect-ct": "max-age=0"
+  },
+  "security": {
+    "present": [
+      "strict-transport-security: max-age=31536000; includeSubDomains; preload",
+      "content-security-policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.zecible.fr *.zcb.fr *.google-analytics.com *.googleapis.com *.gstatic.com *.google.com *.googleta",
+      "x-frame-options: sameorigin",
+      "x-content-type-options: nosniff",
+      "referrer-policy: strict-origin-when-cross-origin",
+      "x-xss-protection: 1; mode=block"
+    ],
+    "missing": [
+      "permissions-policy",
+      "cross-origin-opener-policy",
+      "cross-origin-resource-policy"
+    ]
+  },
+  "tech": [
+    "PHP",
+    "YwhModSec"
+  ],
+  "waf": [],
+  "extras": {
+    "set_cookie": "SESSID-YWH-ZECIBLE=2563f5f506bfd299e856ebf38a17d5c1; path=/; domain=.zecible.fr; secure; HttpOnly; SameSite=Lax",
+    "cookies": [
+      {
+        "name": "SESSID-YWH-ZECIBLE",
+        "value": "2563f5f506bfd299e856ebf38a17d5c1",
+        "secure": true,
+        "httponly": true,
+        "samesite": "Lax"
+      }
+    ],
+    "robots": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "sitemap": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "security_txt": {
+      "status": 200,
+      "len": 1115,
+      "preview": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512  Contact: security@zecible.pro Contact: https://www.zecible.fr/contactez-nous Encryption: https://stat"
+    },
+    "crossdomain": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "favicon": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "humans": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "ads": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "manifest": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    },
+    "security_root": {
+      "status": 404,
+      "len": 82,
+      "preview": ""
+    }
+  },
+  "status": 200,
+  "final_url": "https://ywh.fichiers.zecible.fr/",
+  "captcha": [],
+  "challenge": false
+}

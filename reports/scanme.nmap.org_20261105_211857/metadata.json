@@ -1,0 +1,20 @@
+{
+  "target": "scanme.nmap.org_20261105_211857",
+  "scan_time": "2026-11-05 21:19:02",
+  "total_findings": 0,
+  "severity_summary": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0,
+    "INFORMATIONAL": 0
+  },
+  "findings": [],
+  "pocs": [],
+  "evidence_files": [
+    "dns_output.json",
+    "http_output.json",
+    "ports_output.json",
+    "recon_notes.md"
+  ]
+}

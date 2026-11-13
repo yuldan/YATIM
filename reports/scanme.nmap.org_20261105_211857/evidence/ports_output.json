@@ -1,0 +1,7 @@
+{
+  "host": "scanme.nmap.org",
+  "open": [
+    80
+  ],
+  "scanned": 20
+}

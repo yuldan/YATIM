@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/memory\PRIVESC_MODE.md

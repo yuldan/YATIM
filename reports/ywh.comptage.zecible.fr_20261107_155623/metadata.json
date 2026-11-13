@@ -1,0 +1,81 @@
+{
+  "target": "ywh.comptage.zecible.fr_20261107_155623",
+  "scan_time": "2026-11-07 15:58:00",
+  "total_findings": 5,
+  "severity_summary": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 5,
+    "INFORMATIONAL": 0
+  },
+  "findings": [
+    {
+      "file_name": "[LOW]_path_env_403_276b.md",
+      "relative_path": "findings/[LOW]_path_env_403_276b.md",
+      "title": "Path /.env → 403 (276b)",
+      "severity": "LOW",
+      "cvss": "5.3 [STUB]",
+      "cwe": "CWE-284",
+      "endpoint": "ywh.comptage.zecible.fr",
+      "last_modified": "2026-11-07 15:58:00"
+    },
+    {
+      "file_name": "[LOW]_path_git_head_403_276b.md",
+      "relative_path": "findings/[LOW]_path_git_head_403_276b.md",
+      "title": "Path /.git/HEAD → 403 (276b)",
+      "severity": "LOW",
+      "cvss": "5.3 [STUB]",
+      "cwe": "CWE-284",
+      "endpoint": "ywh.comptage.zecible.fr",
+      "last_modified": "2026-11-07 15:58:00"
+    },
+    {
+      "file_name": "[LOW]_path_git_config_403_276b.md",
+      "relative_path": "findings/[LOW]_path_git_config_403_276b.md",
+      "title": "Path /.git/config → 403 (276b)",
+      "severity": "LOW",
+      "cvss": "5.3 [STUB]",
+      "cwe": "CWE-284",
+      "endpoint": "ywh.comptage.zecible.fr",
+      "last_modified": "2026-11-07 15:58:00"
+    },
+    {
+      "file_name": "[LOW]_path_gitignore_403_276b.md",
+      "relative_path": "findings/[LOW]_path_gitignore_403_276b.md",
+      "title": "Path /.gitignore → 403 (276b)",
+      "severity": "LOW",
+      "cvss": "5.3 [STUB]",
+      "cwe": "CWE-284",
+      "endpoint": "ywh.comptage.zecible.fr",
+      "last_modified": "2026-11-07 15:58:00"
+    },
+    {
+      "file_name": "[LOW]_path_svn_entries_403_276b.md",
+      "relative_path": "findings/[LOW]_path_svn_entries_403_276b.md",
+      "title": "Path /.svn/entries → 403 (276b)",
+      "severity": "LOW",
+      "cvss": "5.3 [STUB]",
+      "cwe": "CWE-284",
+      "endpoint": "ywh.comptage.zecible.fr",
+      "last_modified": "2026-11-07 15:58:00"
+    }
+  ],
+  "pocs": [],
+  "evidence_files": [
+    "ai_output.json",
+    "api_output.json",
+    "cert_output.json",
+    "dns_output.json",
+    "emails_output.json",
+    "http_output.json",
+    "js_output.json",
+    "methods_output.json",
+    "paths_output.json",
+    "probe_output.json",
+    "quick_output.json",
+    "recon_notes.md",
+    "robots_output.json",
+    "wayback_output.json"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "target_raw": "https://ywh.mydata.zecible.fr",
+    "base": "https://ywh.mydata.zecible.fr",
+    "host": "ywh.mydata.zecible.fr",
+    "domain": "ywh.mydata.zecible.fr",
+    "started": "2026-11-07 09:05:03 UTC",
+    "stages": [
+      "http",
+      "dns",
+      "robots",
+      "js",
+      "wayback",
+      "methods",
+      "quick",
+      "api",
+      "report"
+    ],
+    "threads": 4,
+    "fast": true,
+    "deep": false,
+    "mode": "fast",
+    "started_ts": 1794042303.5672336,
+    "duration_s": 303.1,
+    "finished": "2026-11-07 09:10:06 UTC"
+  },
+  "summary": {
+    "stages_run": [
+      "http",
+      "dns",
+      "robots",
+      "js",
+      "wayback",
+      "methods",
+      "quick",
+      "api",
+      "report"
+    ],
+    "mode": "fast",
+    "tech": [],
+    "waf": [],
+    "subdomains": 1,
+    "live_subdomains": 0,
+    "related_hosts": 0,
+    "other_sites": [],
+    "endpoints": 6,
+    "path_hits": 0,
+    "secrets": 0,
+    "emails": 0,
+    "open_ports": [],
+    "findings_by_sev": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "evidence_status": {
+      "CONFIRMED": 0,
+      "OBSERVED": 0,
+      "SPECULATIVE": 0
+    },
+    "zero_fp_gate": "CONFIRMED requires raw HTTP proof; SPECULATIVE must be verified live before reporting",
+    "artifact_dirs": {
+      "findings": 0,
+      "pocs": 0,
+      "evidence": "evidence/"
+    },
+    "next_actions": []
+  },
+  "results": {
+    "http": {
+      "headers": {},
+      "security": {},
+      "tech": [],
+      "waf": [],
+      "extras": {},
+      "status": null
+    },
+    "dns": {
+      "A": [
+        "51.91.55.194"
+      ],
+      "RESOLVED": [
+        "51.91.55.194"
+      ]
+    },
+    "robots": {
+      "robots_paths": [],
+      "sitemaps": [],
+      "sitemaps_urls": [],
+      "disallowed": []
+    },
+    "js": {
+      "scripts": [],
+      "endpoints": [],
+      "secrets": [],
+      "apis": [],
+      "libs": []
+    },
+    "wayback": {
+      "count": 8,
+      "param_urls": [
+        "https://ywh.mydata.zecible.fr/mydata.js?t=1739980424",
+        "https://ywh.mydata.zecible.fr/mydata.js?t=1782471718"
+      ],
+      "interesting": [],
+      "params": [],
+      "other_hosts": []
+    },
+    "methods": {
+      "allowed": [],
+      "trace": "ERR",
+      "put": null,
+      "options": null,
+      "waf_block": false
+    },
+    "quick": {
+      "cors": [],
+      "open_redirect": [],
+      "notes": []
+    },
+    "api": {
+      "schemas": [],
+      "graphql": {
+        "error": "HTTPSConnectionPool(host='ywh.mydata.zecible.fr', port=443): Read timed out. (read timeout=8)"
+      },
+      "paths_harvested": 0,
+      "notes": [
+        "no API schema surface detected"
+      ]
+    }
+  },
+  "findings": [],
+  "endpoints": [
+    "/",
+    "/contact",
+    "/destinataires",
+    "/faq",
+    "/mydata.js",
+    "/rgpd"
+  ],
+  "hosts": [
+    "ywh.mydata.zecible.fr"
+  ],
+  "emails": [],
+  "social": [],
+  "other_sites": [],
+  "external_urls": []
+}

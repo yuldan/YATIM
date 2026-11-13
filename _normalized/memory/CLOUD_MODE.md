@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/memory\CLOUD_MODE.md

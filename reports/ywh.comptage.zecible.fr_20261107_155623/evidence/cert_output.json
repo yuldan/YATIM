@@ -1,0 +1,10 @@
+{
+  "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+  "subject": "CN=ywh.comptage.zecible.fr",
+  "san": [
+    "ywh.comptage.zecible.fr"
+  ],
+  "related": [],
+  "not_before": "2026-10-28T08:46:35+00:00",
+  "not_after": "2027-01-26T08:46:34+00:00"
+}

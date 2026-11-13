@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.agents\skills\windows-disk-cleanup\scripts\fast_clean_safe.sh

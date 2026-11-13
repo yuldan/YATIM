@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/memory\SCADA_MODE.md

@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "PUT:403",
+    "DELETE:403"
+  ],
+  "trace": 405,
+  "put": null,
+  "options": {
+    "status": 200,
+    "allow": ""
+  },
+  "waf_block": false
+}

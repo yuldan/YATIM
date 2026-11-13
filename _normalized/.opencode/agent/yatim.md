@@ -1,0 +1,1 @@
+/home/jelangkung/Unduhan/YATIM/.opencode\agent\yatim.md
